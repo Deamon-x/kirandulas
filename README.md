@@ -1,4 +1,4 @@
 # kirandulas
 osztálykirándulás terve
 
-találkozunk a Nyugatinál szombaton 7:30-kor.
+Találkozzunk a Nyugatinál szombaton 7:30-kor.
